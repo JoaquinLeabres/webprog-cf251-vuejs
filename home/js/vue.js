@@ -11,6 +11,7 @@ const app = Vue.createApp({
                 {name: 'Fish', url: 'img_fish.svg'},
                 {name: 'Pizza', url: 'img_pizza.svg'},
                 {name: 'Rice', url: 'img_rice.svg'}  
+            ]
         }
     }
 })
