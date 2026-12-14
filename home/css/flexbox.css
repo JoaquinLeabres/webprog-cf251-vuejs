@@ -1,0 +1,20 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(245, 230, 255);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gallery img {
+    max-width: 100%;
+    height: auto;
+}
