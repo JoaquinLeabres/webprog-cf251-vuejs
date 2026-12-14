@@ -1,7 +1,7 @@
 const app = Vue.createApp({
     data() {
         return {
-            message: "CSS and Javascript in their own folders"
+            message: "CSS AND JAVASCRIPT IN THEIR OWN FOLDER",
 
             manyFoods: [
                 { name: 'Burrito', url: 'img/img_burrito.svg' },
@@ -10,11 +10,10 @@ const app = Vue.createApp({
                 { name: 'Soup', url: 'img/img_soup.svg' },
                 { name: 'Fish', url: 'img/img_fish.svg' },
                 { name: 'Pizza', url: 'img/img_pizza.svg' },
-                { name: 'Rice', url: 'img/img_rice.svg' }  
+                { name: 'Rice', url: 'img/img_rice.svg' }
             ]
         }
     }
 });
-  
-app.mount('#app');
 
+app.mount('#app');
