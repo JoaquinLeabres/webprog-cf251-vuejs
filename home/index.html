@@ -15,6 +15,18 @@
 <div id="app">
   {{ message }}
 </div>
+
+    <h1>Example 'v-for' to create images and text</h1>
+
+    <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+
+    <div class="food-gallery">
+        <figure v-for="x in manyFoods" :key="x.name">
+            <img :src="x.url" :alt="x.name">
+            <figcaption>{{ x.name }}</figcaption>
+        </figure>
+    </div>
+  
 <h1>Personal Profile Web Page</h1>
 
 <div class="profile">
