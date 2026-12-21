@@ -16,7 +16,7 @@ export default {
 };
 </script>
 
-<style><style>
+<style>
   #app > div {
     border: dashed black 1px;
     display: inline-block;
@@ -24,4 +24,4 @@ export default {
     padding: 10px;
     background-color: red;
   }
-</style></style>
+</style>
