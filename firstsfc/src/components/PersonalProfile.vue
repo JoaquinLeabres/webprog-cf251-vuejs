@@ -1,5 +1,4 @@
-<!doctype html>
-<html lang="en">
+<template>
   <head>
     <meta charset="utf-8">
     <meta
@@ -362,4 +361,7 @@
     <script src="function/js.js?v=9"></script>
     <script src="function/vue.js?v=9"></script>
   </body>
-</html>
+<template>
+
+<script><script/>
+<style><style/>
